@@ -1,0 +1,37 @@
+ O projeto MATH ALVES | DO TATAME À ARENA foi criado com sucesso dentro da pasta Projeto atrevido.
+  ──────
+  ### 🥋 Conceito & Direção de Arte Aplicada
+
+  O site foi construído sob uma direção de arte cinematográfica inspirada em estúdios de Creative Development, unindo a tradição marcial do Judô à alta performance dos Esports e Streaming:
+
+  1. A Paleta & Texturas:
+      • Dojo Noir & Tatame Weave: Tons profundos de carvão (#07080a), textura sutil de esteira de palha de tatame, couro marrom da faixa (#d97724) e ouro envelhecido (#e5ad35).
+      • Arena Digital: Acentos em ciano elétrico (#00f5ff) e rubi de transmissão ao vivo (#ff2d55), combinados a uma camada de film grain analógico.
+  2. Integração das Mídias Oficiais:
+      • animacao 2.webp: Usada no Hero e na seção Setup / Battlestation, destacando a postura com o quimono do São Paulo FC e os periféricos com hotspots interativos (teclado rapid trigger, mouse 8000Hz,
+      monitores esports, áudio planar e rig de streaming).
+      • animacao.webp: Peça central da seção O Caminho do Judô, demonstrando o Ippon Seoi Nage com análise dos 4 pilares: Disciplina, Técnica, Foco e Controle.
+      • animacao youtube.webp: Seção YouTube & Guias, apresentando a serenidade da postura Seiza com partículas douradas e botão interativo de inscrição com confetes.
+      • animacao discord.png: Seção Comunidade & Discord, mostrando o Dojo social e os canais de voz e squad.
+      • animacao divulgacao twitter.png: Seção Redes Sociais & Hype, destacando a pose de batalha com a tag oficial @twt_mathalves.
+      • animacao apaixonado.jpeg, animacao feliz.jpeg, animacao hype.jpeg: Transformados em versões recortadas com transparência (emote-heart.png, emote-victory.png, emote-hype.png) no Emotes Playground,
+      com reações interativas de tempestade de corações, comemorações e confetes sonoros.
+
+  ──────
+  ### 🛠️ Estrutura e Funcionalidades Técnicas
+
+  • Stack: React 19 + TypeScript + Vite + Tailwind CSS + Framer Motion + Lenis Smooth Scroll + Canvas Confetti.
+  • Áudio Sintetizado (Web Audio API): Sistema nativo de efeitos sonoros (tatame impact, cyber click, hype chords e heart chimes) com controle de mute/unmute no cabeçalho.
+  • Cursor Customizado Adaptativo: Cursor magnético com badges dinâmicos (VER, ASSISTIR, DOJO, HYPE, SPEC) no desktop e desativação automática em telas touch.
+  • Pré-carregador Cinematográfico: Transição fluida de 1.2s com contagem, kanji de judô (柔道) e revelação tipográfica.
+  • Barra de Transmissão Ao Vivo: Ticker dinâmico com métricas de live na Twitch e chamada direta para a transmissão.
+  • Responsividade Total: Layouts adaptativos para Ultra-wide, Desktop, Tablet e Mobile.
+  ──────
+  ### 🚀 Como Rodar o Projeto Localmente
+
+  Abra o terminal na pasta do projeto e execute:
+
+    cd "C:\Users\higor\Desktop\Projeto atrevido"
+    npm run dev
+
+  O site estará disponível no seu navegador em http://localhost:3000.
